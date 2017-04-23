@@ -3,6 +3,11 @@
 ## Установка файлов.
 Распакуйте файлы во временную папку.
 
-1. Скопируйте @SRVServer папку в папку со сервером.
-2. Скопируйте задание миссии (@SRV.Chernarus / @SRV.Altis) в корень сервера.
 
+## Как настроить файл миссии
+1. Перейти в папку с миссией **SRV.Altis** и скопировать **SRV**
+2. Вставить **SRV** в свою папку с миссией
+3. В файле **init.sqf** добавьте строку **execVM "SRV\loadModules.sqf";**
+4. В файле **description.ext** добавьте в **class Functions**
+* > class bis_fnc_execvm { allowedTargets = 0; };
+* > class srvcore_fnc_execClient { allowedTargets = 2; };
