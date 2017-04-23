@@ -16,10 +16,10 @@
 > 1. { deleteVehicle _killed; } Call SRVCall_fnc_setVehicleKilled;
 
 
-* SRVCall_fnc_setBuildingChanged Разрушение зданий
-* SRVCall_fnc_setEntityKilled Смерть любого юнита, бот-игрок-техника
-* SRVCall_fnc_setEntityRespawned Респавн юнита
-* SRVCall_fnc_setHandleDisconnect Дисконнект игрока
-* SRVCall_fnc_setPlayerConnected Присоеденение игрока
-* SRVCall_fnc_setPlayerKilled Смерть игрока
-* SRVCall_fnc_setVehicleKilled Смерть техники
+* SRVCall_fnc_setBuildingChanged <sup>_Разрушение зданий_</sup>
+* SRVCall_fnc_setEntityKilled <sup>_Смерть любого юнита, бот-игрок-техника_</sup>
+* SRVCall_fnc_setEntityRespawned <sup>_Респавн юнита_</sup>
+* SRVCall_fnc_setHandleDisconnect <sup>_Дисконнект игрока_</sup>
+* SRVCall_fnc_setPlayerConnected <sup>_Присоеденение игрока_</sup>
+* SRVCall_fnc_setPlayerKilled <sup>_Смерть игрока_</sup>
+* SRVCall_fnc_setVehicleKilled <sup>_Смерть техники_</sup>
