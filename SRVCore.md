@@ -1,5 +1,4 @@
-* _Obj Call SRVCore_fnc_getEveryContainer <sup>_Получает список лута в контейнерах_</sup>
-> _items = vehicle player Call SRVCore_fnc_getEveryContainer;
-* [_Obj, _Items] Call SRVCore_fnc_setEveryContainer <sup>_Загружает сохраненный лут в контейнеры_</sup>
-> [vehicle player, _items ] Call SRVCore_fnc_setEveryContainer;
+* [$param, ${ CODE }, $Client] Call SRVCore_fnc_execCommand;
+> [player, { diag_log format["%1 is Called", _this]; }] Call SRVCore_fnc_execCommand; //Выполняет команду на сервере
+> [_message, { player commandChat _this; }, _player] Call SRVCore_fnc_execCommand; //Выполняет команду на клиенте
 
