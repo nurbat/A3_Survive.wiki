@@ -2,6 +2,9 @@
 * > [player, { diag_log format["%1 is Called", _this]; }] Call SRVCore_fnc_execCommand; //Выполняет команду на сервере, с клиента
 * > [_message, { player commandChat _this; }, _player] Call SRVCore_fnc_execCommand; //Выполняет команду на клиенте, со сервера
 
-[$time, ${ CODE }, $isGlobalTime = false] Call SRVCore_fnc_createJob;
+Return Key = [$time, ${ CODE }, $isGlobalTime = false] Call SRVCore_fnc_createJob;
 * > [60, { diag_log "60 Seconds Later"; }] Call SRVCore_fnc_createJob; //Выполнит задачу через 60 секунд
 * > [time + 120, { diag_log "60 Seconds Later"; }, true] Call SRVCore_fnc_execCommand; //Выполнит задачу через 120 секунд, относительно времени сервера
+
+[$key] Call SRVCore_fnc_deleteJob;
+* > [60, { diag_log "60 Seconds Later"; }] Call SRVCore_fnc_createJob; //Удаляет созданную задачу, по ключу
