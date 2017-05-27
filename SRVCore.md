@@ -7,7 +7,7 @@
 * > [time + 120, { diag_log "60 Seconds Later"; }, true] Call SRVCore_fnc_createJob; //Выполнит задачу через 120 секунд, относительно времени сервера
 
 [$key] Call SRVCore_fnc_deleteJob;
-* > [60, { diag_log "60 Seconds Later"; }] Call SRVCore_fnc_deleteJob; //Удаляет созданную задачу, по ключу
+* > "0000-KEY1" Call SRVCore_fnc_deleteJob; //Удаляет созданную задачу, по ключу
 
 [$nameEvent, ${ CODE }] Call SRVCore_fnc_createEvent;
 see [One](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers), [Two](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers/addMissionEventHandler)
