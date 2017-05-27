@@ -4,7 +4,7 @@
 
 **$Key** = [$time, ${ CODE }, $isGlobalTime = false] Call SRVCore_fnc_createJob;
 * > [60, { diag_log "60 Seconds Later"; }] Call SRVCore_fnc_createJob; //Выполнит задачу через 60 секунд
-* > [time + 120, { diag_log "60 Seconds Later"; }, true] Call SRVCore_fnc_execCommand; //Выполнит задачу через 120 секунд, относительно времени сервера
+* > [time + 120, { diag_log "60 Seconds Later"; }, true] Call SRVCore_fnc_createJob; //Выполнит задачу через 120 секунд, относительно времени сервера
 
 [$key] Call SRVCore_fnc_deleteJob;
 * > [60, { diag_log "60 Seconds Later"; }] Call SRVCore_fnc_createJob; //Удаляет созданную задачу, по ключу
