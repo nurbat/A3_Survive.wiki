@@ -11,4 +11,4 @@
 
 [$nameEvent, ${ CODE }] Call SRVCore_fnc_createEvent;
 see [One](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers), [Two](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers/addMissionEventHandler)
-* > [60, { diag_log "60 Seconds Later"; }] Call SRVCore_fnc_createJob; //Удаляет созданную задачу, по ключу
+* > ["PlayerConnected", { diag_log "Player is Connected"; }] Call SRVCore_fnc_createEvent; //Создает новый ивент
