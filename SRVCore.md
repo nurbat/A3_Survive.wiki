@@ -13,3 +13,9 @@
 [$nameEvent, ${ CODE }] Call SRVCore_fnc_createEvent;
 see [One](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers), [Two](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers/addMissionEventHandler)
 * > ["PlayerConnected", { diag_log "Player is Connected"; }] Call SRVCore_fnc_createEvent; //Создает новый ивент
+
+**$IdValue** = [$objKey, $varKey, $varValue] Call SRVCore_fnc_setVar;
+* > [_player getVariable ["Session", ""], "Money", 50] Call SRVCore_fnc_setVar; //Создает новую запись в сессии игрока
+
+**$Value** = [$objKey, $varKey] Call SRVCore_fnc_getVar;
+* > [_player getVariable ["Session", ""], "Money"] Call SRVCore_fnc_getVar; //Достает запись из сессии игрока
