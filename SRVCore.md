@@ -17,5 +17,5 @@ see [One](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers), [Two](htt
 **$IdValue** = [$KEY <STRING, OBJECT>, $varKey <STRING>, $varValue] Call SRVCore_fnc_setVar;
 * > [_player getVariable ["Session", ""], "Money", 50] Call SRVCore_fnc_setVar; //Создает новую запись в сессии игрока
 
-**$Value** = [$KEY <STRING, OBJECT>, $varKey <STRING>] Call SRVCore_fnc_getVar;
+**$Value** = [$KEY <STRING, OBJECT>, $varKey <STRING> ] Call SRVCore_fnc_getVar;
 * > [_player getVariable ["Session", ""], "Money"] Call SRVCore_fnc_getVar; //Достает запись из сессии игрока
