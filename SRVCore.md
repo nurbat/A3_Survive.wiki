@@ -19,3 +19,10 @@ see [One](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers), [Two](htt
 
 **$Value** = [$KEY <STRING, OBJECT>, $varKey <STRING> ] Call SRVCore_fnc_getVar;
 * > [_player getVariable ["Session", ""], "Money"] Call SRVCore_fnc_getVar; //Достает запись из сессии игрока
+
+[$NameEvent <STRING>, ${ _this CODE } ] Call SRVCore_fnc_createEvent; //Делегат, подобному C#
+* > ["AdminKilled", { _this setDamage 1; }] Call SRVCore_fnc_createEvent; //Задаем свой ивент, массив функций
+* > ["AdminKilled", { "Админ убил $this_name" }] Call SRVCore_fnc_createEvent; //Задаем свой ивент, массив функций
+
+[$Params, $NameEvent <STRING>] Call SRVCore_fnc_runEvent; //Выполнение делегата, подобному C#
+* > [_player, "AdminKilled"] Call SRVCore_fnc_runEvent; //Выполнится 2 задачи, которые прописали выше
