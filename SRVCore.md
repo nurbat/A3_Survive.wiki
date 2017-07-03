@@ -26,3 +26,7 @@ see [One](https://community.bistudio.com/wiki/Arma_3:_Event_Handlers), [Two](htt
 
 [$Params, $NameEvent <STRING>] Call SRVCore_fnc_runEvent; //Выполнение делегата, подобному C#
 * > [_player, "AdminKilled"] Call SRVCore_fnc_runEvent; //Выполнится 2 задачи, которые прописали выше
+
+SRVCore_cfg_Commands pushBack ["$CommandName", ${CODE}] //Добавляет команду в чат игры
+* > #createAdmin hummer owner //Создаст администратора на ник hummer с правами owner
+* > #offroad //Создаст внедорожник рядом с игроком
